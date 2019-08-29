@@ -1,0 +1,20 @@
+Welcome to the TranspTester wiki!
+
+A common requisite of an operating system is for the provision of a raw function sandbox, somewhere to mix, match and combine the effects of functions for the specific task on hand. In the attempt to render transparent forms, this script offers up a hodgepodge made from basic GUI elements, three functions along with their various conditions and flags:
+
+WinSet, ExStyle, ...
+WinSet, Transparent, ...
+WinSet TransColor, ...
+SetLayeredWindowAttributes
+UpdateLayeredWindow
+
+The effects of moving the rendered forms across the default desktop is also examined, bearing in mind the virtual desktop in a multi-monitor environment requires additional consideration.
+
+Usage:
+Adjust the Transptester settings, then press Go. Drag the form around with the mouse in the titlebar area. When the form is closed or cancelled, the button is clicked to show the underlay form for the purposes of comparison.
+Esc mimics the Cancel button, but it also quits the program from any msgbox, F1 to reload either the test form or gui in focus.
+
+
+Notes:
+in this scenario, the underlay form is always used to render all of the desired content, the overlay serves as  a filter alone. It can be seen that applying effects to the overlay may not be necessary, and even the inclusion of any extra overlay form for one's transparent project can be called into question.
+The script doesn't explicitly use any GDIPlus https://www.autohotkey.com/boards/viewtopic.php?t=6517 functions, but that may change through ongoing versions.
