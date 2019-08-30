@@ -11,9 +11,11 @@ UpdateLayeredWindow
 The effects of moving the rendered forms across the default desktop is also examined, bearing in mind the virtual desktop in a multi-monitor environment requires additional consideration.
 
 Usage:
-Adjust the Transptester settings, then press Go. Drag the form around with the mouse in the titlebar area. When the form is closed or cancelled, the button is clicked to show the underlay form for the purposes of comparison.
-Esc mimics the Cancel button, but it also quits the program from any msgbox, F1 to reload either the test form or gui in focus.
-
+Adjust the TranspTester settings, then press Go. Drag the form around with the mouse in the titlebar area. When the form is closed or cancelled, the button is clicked to show the underlay form for the purposes of comparison.
+Esc mimics the Cancel button, but it also quits the program from any msgbox interrupt, F1 to reload either the test form or gui in focus.
+Check Output Vars to output styles & attributes of the underlay form.
+check SO Example to handle the content offered at https://stackoverflow.com/questions/37033113/autohotkey-gui-with-embedded-html-and-transparent-background and here https://www.autohotkey.com/boards/viewtopic.php?t=17444
+Check Use Setlayer to use the SetLayeredWindowAttributes function only.
 
 Notes:
 in this scenario, the underlay form is always used to render all of the desired content, the overlay serves as  a filter alone. It can be seen that applying effects to the overlay may not be necessary, and even the inclusion of any extra overlay form for one's transparent project can be called into question.
