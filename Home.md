@@ -18,7 +18,9 @@ Check SO Example to handle the content offered at https://stackoverflow.com/ques
 Check Use Setlayer to use the SetLayeredWindowAttributes function exclusively for layering.
 
 Notes:
-in this scenario, the underlay form is always used to render all of the desired content, the overlay form serves as  a filter alone. It can be seen that applying effects to the overlay may not be necessary, and even the inclusion of any extra overlay form for one's transparent project can be called into question.
+in this scenario, the underlay form is always used to render all of the desired content, the overlay form serves as a filter alone. It can be seen that applying effects to the overlay may not be necessary, and even the inclusion of any extra overlay form for one's transparent project can be called into question.
+Enumeration of the ActiveX controls was intended for the retrieval of the child window styles, at least one codebank would play host for a better method.
+In certain situations, the tester form loses mouse focus,
 
 Wishlist:
 Update the showing target form(s) with the settings on the main gui.
