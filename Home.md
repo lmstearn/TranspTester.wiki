@@ -25,7 +25,7 @@ In TranspTester, the underlay form is always used to render all of the desired c
 Enumeration of the ActiveX controls was intended for the retrieval of the child window styles, at least one codebank would play host for a better method. In most cases the transparency methods in the parent window override those of the children, but the validity of this assertion remains to be tested.<br>
 On W10, with no overlay form, the tester ActiveX form can be clicked-through on _TransColor_, with the titlebar also click-through when _Layered_. There is no click-through on a _Transparent_ selection alone, because the wrapped `SetLayeredWindowAttributes` function does not use `ULW_COLORKEY`.<br>
 With image underlays, click-through occurs on _Layered_ with _Use Setlayer_ unchecked.<br>
-Adjustments were made to the mouse speed regarding small slider interval and mouse driver issues on this machine.
+Adjustments were made to the mouse speed in an attempt to address small slider interval length and mouse driver issues on this machine.
 
 ## Wishlist:
 Update the showing target form(s) with the settings on the main gui.<br>
