@@ -33,6 +33,7 @@ Because UpdateLayeredWindow is called throughout window moves, consider algorith
 Consider the inclusion of [GDIPlus](https://www.autohotkey.com/boards/viewtopic.php?t=6517) functions.<br>
 ## Further reading:<br>
 * [1998 Dr. Dobbs Article on Transparency](https://marknelson.us/posts/1998/03/01/transparent-atl-controls.html)
+* [Window Features](https://docs.microsoft.com/en-us/windows/win32/winmsg/window-features)
 * [High-Performance Window Layering Using the Windows Composition Engine](https://msdn.microsoft.com/magazine/dn745861?f=255&MSPPError=-2147217396)
 * [Reduce Graphics Flicker with Double Buffering for Forms and Controls](https://docs.microsoft.com/en-us/dotnet/framework/winforms/advanced/how-to-reduce-graphics-flicker-with-double-buffering-for-forms-and-controls)
 * Proof of Concept: [Transparent Buttons](https://gist.github.com/AHK-just-me/5476195)
