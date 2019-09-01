@@ -1,28 +1,39 @@
 Welcome to the TranspTester wiki!
 
-A common requisite of an operating system is for the provision of a raw function sandbox, somewhere to mix, match and combine the effects of functions for the specific task on hand. In the attempt to render transparent forms, this script offers up a hodgepodge made from basic GUI elements, three functions along with their various conditions and flags:
+Looking for somewhere to test transparency?<br>
+A common requisite of an operating system is for the provision of a raw function sandbox, somewhere to mix, match and combine the effects of functions for the specific task on hand. In the attempt to render transparent forms, this script offers up a hodgepodge made from basic GUI elements, three functions along with their various conditions and flags:<br>
 
-WinSet, ExStyle, ...
-WinSet, Transparent, ...
-WinSet TransColor, ...
-SetLayeredWindowAttributes
-UpdateLayeredWindow
+`WinSet, ExStyle, ...`<br>
+`WinSet, Transparent, ...`<br>
+`WinSet TransColor, ...`<br>
+`SetLayeredWindowAttributes`<br>
+`UpdateLayeredWindow`<br>
 
-The effects of moving the rendered forms across the default desktop is also examined, bearing in mind the virtual desktop in a multi-monitor environment requires additional consideration.
+The effects of moving the rendered forms across the default desktop is also examined, bearing in mind the virtual desktop in a multi-monitor environment requires additional consideration.<br>
 
-Usage:
-Select controls, if any, for the tester form, then adjust the TranspTester settings, and press Go. Drag the form around with the mouse in the titlebar area. When the form is closed or cancelled, the button is clicked to show the underlay form for the purposes of comparison.
-Esc mimics the Cancel button, but it also quits the program from any msgbox interrupt, F1 to reload either the test form or gui in focus.
-Check Output Vars to output styles & attributes of the underlay form.
-Check SO Example to handle the content offered at https://stackoverflow.com/questions/37033113/autohotkey-gui-with-embedded-html-and-transparent-background and here https://www.autohotkey.com/boards/viewtopic.php?t=17444
-Check Use Setlayer to use the SetLayeredWindowAttributes function exclusively for layering.
+## Usage:
+Select controls, if any, for the tester form, then adjust the TranspTester settings, and press Go. Drag the form around with the mouse in the titlebar area. When the form is closed or cancelled, the button is clicked to show the underlay form for the purposes of comparison.<br>
+Esc mimics the Cancel button, but it also quits the program from any msgbox interrupt, F1 to reload either the test form or gui in focus.<br>
+Check Output Vars to output styles & attributes of the underlay form.<br>
+Check SO Example to handle the content offered at [Stack Overflow](https://stackoverflow.com/questions/37033113/autohotkey-gui-with-embedded-html-and-transparent-background) and [AutoHotkey](https://www.autohotkey.com/boards/viewtopic.php?t=17444).<br>
+Check Use Setlayer to use the SetLayeredWindowAttributes function exclusively for layering.<br>
 
-Notes:
-in this scenario, the underlay form is always used to render all of the desired content, the overlay form serves as a filter alone. It can be seen that applying effects to the overlay may not be necessary, and the inclusion of any other overlay form is for no other purpose than an extra TransColor pixel colour.
-Enumeration of the ActiveX controls was intended for the retrieval of the child window styles, at least one codebank would play host for a better method.
-On W10, with no overlay form, the tester form can be click-through on TransColor, with the titlebar also click-through when layered. There is no click-through on a transparent selection alone.
+## Notes:
+in this scenario, the underlay form is always used to render all of the desired content, the overlay form serves as a filter alone. It can be seen that applying effects to the overlay may not be necessary, and the inclusion of any other overlay form is for no other purpose than an extra _TransColor_ pixel colour.
+Enumeration of the ActiveX controls was intended for the retrieval of the child window styles, at least one codebank would play host for a better method.<br>
+On W10, with no overlay form, the tester form can be clicked-through on _TransColor_, with the titlebar also click-through when _Layered_. There is no click-through on a _Transparent_ selection alone, because the wrapped `SetLayeredWindowAttributes` function does not use `ULW_COLORKEY`.<br>
+Adjustments were made to the mouse speed regarding small slider interval and mouse driver issues on this machine.
 
-Wishlist:
-Update the showing target form(s) with the settings on the main gui.
-Because UpdateLayeredWindow is called throughout window moves, consider algorithms for varying colours and transparency factors to demonstrate the function's capabilities.
-Consider the inclusion of GDIPlus https://www.autohotkey.com/boards/viewtopic.php?t=6517 functions.
+## Wishlist:
+Update the showing target form(s) with the settings on the main gui.<br>
+Because UpdateLayeredWindow is called throughout window moves, consider algorithms for varying colours and transparency factors to demonstrate the function's capabilities.<br>
+Consider the inclusion of [GDIPlus](https://www.autohotkey.com/boards/viewtopic.php?t=6517) functions.<br>
+## Further reading:<br>
+* [1998 Dr. Dobbs Article on Transparency](https://marknelson.us/posts/1998/03/01/transparent-atl-controls.html)
+* [High-Performance Window Layering Using the Windows Composition Engine](https://msdn.microsoft.com/magazine/dn745861?f=255&MSPPError=-2147217396)
+* [Reduce Graphics Flicker with Double Buffering for Forms and Controls](https://docs.microsoft.com/en-us/dotnet/framework/winforms/advanced/how-to-reduce-graphics-flicker-with-double-buffering-for-forms-and-controls)
+* Proof of Concept: [Transparent Buttons](https://gist.github.com/AHK-just-me/5476195)
+* Proof Of Concept: [Scrollable image list](https://autohotkey.com/board/topic/100333-proof-of-concept-scrollable-image-list-supports-gifs/)
+
+
+
