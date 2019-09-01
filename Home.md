@@ -1,6 +1,6 @@
 Welcome!
 
-Looking for somewhere to test transparency?<br>
+Looking for a foolproof of concept transparency tester?<br>
 A common requisite of an operating system is for the provision of a raw function sandbox, somewhere to mix, match and combine the effects of functions for the specific task on hand. In the attempt to render transparent forms, this script offers up a hodgepodge made from basic GUI elements, three functions along with their various conditions and flags:<br>
 
 `WinSet, ExStyle, ...`<br>
