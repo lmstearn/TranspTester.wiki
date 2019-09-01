@@ -21,8 +21,8 @@ Check _SO Example_ to handle the content offered at these [Stack Overflow](https
 Check _Use Setlayer_ to use the `SetLayeredWindowAttributes` function exclusively for _Layering_.<br>
 
 ## Notes:
-in this scenario, the underlay form is always used to render all of the desired content, the overlay form serves as a filter alone. It can be seen that applying effects to the overlay may not be necessary, and the inclusion of any other overlay form is for no other purpose than an extra _TransColor_ pixel colour.
-Enumeration of the ActiveX controls was intended for the retrieval of the child window styles, at least one codebank would play host for a better method.<br>
+In TranspTester, the underlay form is always used to render all of the desired content, the overlay form serves as a filter alone. It can be seen that applying effects to the overlay may not be necessary, and the inclusion of any other overlay form is for no other purpose than an extra _TransColor_ pixel colour.<br>
+Enumeration of the ActiveX controls was intended for the retrieval of the child window styles, at least one codebank would play host for a better method. In most cases the transparency methods in the parent window override those of the children, but the validity of this assertion remains to be tested.<br>
 On W10, with no overlay form, the tester form can be clicked-through on _TransColor_, with the titlebar also click-through when _Layered_. There is no click-through on a _Transparent_ selection alone, because the wrapped `SetLayeredWindowAttributes` function does not use `ULW_COLORKEY`.<br>
 Adjustments were made to the mouse speed regarding small slider interval and mouse driver issues on this machine.
 
