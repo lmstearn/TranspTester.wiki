@@ -14,11 +14,11 @@ The effects of moving the rendered forms across the default desktop is also exam
 ## [Download](https://github.com/lmstearn/TranspTester/archive/master.zip)
 
 ## Usage:
-Select controls, if any, for the tester form, then adjust the TranspTester settings, and press Go. Drag the form around with the mouse in the titlebar area. When the form is closed or cancelled, the button is clicked to show the underlay form for the purposes of comparison.<br>
-Esc mimics the Cancel button, but it also quits the program from any msgbox interrupt, F1 to reload either the test form or gui in focus.<br>
-Check Output Vars to output styles & attributes of the underlay form.<br>
-Check SO Example to handle the content offered at [Stack Overflow](https://stackoverflow.com/questions/37033113/autohotkey-gui-with-embedded-html-and-transparent-background) and [AutoHotkey](https://www.autohotkey.com/boards/viewtopic.php?t=17444).<br>
-Check Use Setlayer to use the SetLayeredWindowAttributes function exclusively for layering.<br>
+Select controls, if any, for the tester form, then adjust the TranspTester settings, and press _Go_. Drag the form around with the mouse in the titlebar area. When the form with an overlay is closed or cancelled, the button is clicked to show the underlay form for the purposes of comparison.<br>
+**Esc** mimics the _Cancel_ button, but it also quits the program from any msgbox interrupt, **F1** to reload either the test form or gui in focus.<br>
+Check _Output Vars_ to output styles & attributes of the underlay form.<br>
+Check _SO Example_ to handle the content offered at [Stack Overflow](https://stackoverflow.com/questions/37033113/autohotkey-gui-with-embedded-html-and-transparent-background) and [AutoHotkey](https://www.autohotkey.com/boards/viewtopic.php?t=17444).<br>
+Check _Use Setlayer_ to use the `SetLayeredWindowAttributes` function exclusively for _Layering_.<br>
 
 ## Notes:
 in this scenario, the underlay form is always used to render all of the desired content, the overlay form serves as a filter alone. It can be seen that applying effects to the overlay may not be necessary, and the inclusion of any other overlay form is for no other purpose than an extra _TransColor_ pixel colour.
