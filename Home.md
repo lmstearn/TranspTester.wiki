@@ -1,4 +1,4 @@
-Welcome to the TranspTester wiki!
+Welcome!
 
 Looking for somewhere to test transparency?<br>
 A common requisite of an operating system is for the provision of a raw function sandbox, somewhere to mix, match and combine the effects of functions for the specific task on hand. In the attempt to render transparent forms, this script offers up a hodgepodge made from basic GUI elements, three functions along with their various conditions and flags:<br>
@@ -10,6 +10,8 @@ A common requisite of an operating system is for the provision of a raw function
 `UpdateLayeredWindow`<br>
 
 The effects of moving the rendered forms across the default desktop is also examined, bearing in mind the virtual desktop in a multi-monitor environment requires additional consideration.<br>
+
+## [Download](https://github.com/lmstearn/TranspTester/archive/master.zip)
 
 ## Usage:
 Select controls, if any, for the tester form, then adjust the TranspTester settings, and press Go. Drag the form around with the mouse in the titlebar area. When the form is closed or cancelled, the button is clicked to show the underlay form for the purposes of comparison.<br>
