@@ -18,9 +18,9 @@ Check SO Example to handle the content offered at https://stackoverflow.com/ques
 Check Use Setlayer to use the SetLayeredWindowAttributes function exclusively for layering.
 
 Notes:
-in this scenario, the underlay form is always used to render all of the desired content, the overlay form serves as a filter alone. It can be seen that applying effects to the overlay may not be necessary, and even the inclusion of any extra overlay form for one's transparent project can be called into question.
+in this scenario, the underlay form is always used to render all of the desired content, the overlay form serves as a filter alone. It can be seen that applying effects to the overlay may not be necessary, and the inclusion of any other overlay form is for no other purpose than an extra TransColor pixel colour.
 Enumeration of the ActiveX controls was intended for the retrieval of the child window styles, at least one codebank would play host for a better method.
-In certain situations, the tester form loses mouse focus,
+On W10, with no overlay form, the tester form can be click-through on TransColor, with the titlebar also click-through when layered. There is no click-through on a transparent selection alone.
 
 Wishlist:
 Update the showing target form(s) with the settings on the main gui.
