@@ -17,7 +17,7 @@ The effects of moving the rendered forms across the default desktop is also exam
 Select controls, if any, for the tester form, then adjust the TranspTester settings, and press _Go_. Drag the form around with the mouse in the titlebar area. When the form with an overlay is closed or cancelled, the button is clicked to show the underlay form for the purposes of comparison.<br>
 **Esc** mimics the _Cancel_ button, but it also quits the program from any msgbox interrupt, **F1** to reload either the test form or gui in focus.<br>
 Check _Output Vars_ to output styles & attributes of the underlay form.<br>
-Check _SO Example_ to handle the content offered at [Stack Overflow](https://stackoverflow.com/questions/37033113/autohotkey-gui-with-embedded-html-and-transparent-background) and [AutoHotkey](https://www.autohotkey.com/boards/viewtopic.php?t=17444).<br>
+Check _SO Example_ to handle the content offered at these [Stack Overflow](https://stackoverflow.com/questions/37033113/autohotkey-gui-with-embedded-html-and-transparent-background) and [AutoHotkey](https://www.autohotkey.com/boards/viewtopic.php?t=17444) questions.<br>
 Check _Use Setlayer_ to use the `SetLayeredWindowAttributes` function exclusively for _Layering_.<br>
 
 ## Notes:
