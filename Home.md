@@ -31,6 +31,8 @@ Although slow mouse strokes work well with the sliders on this machine, adjustme
 Update the showing target form(s) with the settings on the main gui.<br>
 Because UpdateLayeredWindow is called throughout window moves, consider algorithms for varying colours and transparency factors to demonstrate the function's capabilities.<br>
 Consider the inclusion of [GDIPlus](https://www.autohotkey.com/boards/viewtopic.php?t=6517) functions.<br>
+## Credits:<br>
+Many thanks to the awesome AHK community. Helpful threads are referenced as comments in the script.<br>
 ## Further reading:<br>
 * [1998 Dr. Dobbs Article on Transparency](https://marknelson.us/posts/1998/03/01/transparent-atl-controls.html)
 * [Window Features](https://docs.microsoft.com/en-us/windows/win32/winmsg/window-features)
