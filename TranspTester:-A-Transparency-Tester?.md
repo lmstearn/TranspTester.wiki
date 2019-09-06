@@ -28,7 +28,7 @@ With image underlays, click-through occurs on _Layered_ with _Use Setlayer_ unch
 Although slow mouse strokes work well with the sliders on this machine, adjustments were made to the mouse speed in an attempt to address suspected small slider (+ interval) length along with mouse driver issues.
 
 ## Wishlist:
-Update the showing target form(s) with the settings on the main gui.<br>
+Update the showing target form(s) dynamically with the settings on the main gui.<br>
 Because UpdateLayeredWindow is called throughout window moves, consider algorithms for varying colours and transparency factors to demonstrate the function's capabilities.<br>
 Consider the inclusion of [GDIPlus](https://www.autohotkey.com/boards/viewtopic.php?t=6517) functions.<br>
 ## Credits:<br>
