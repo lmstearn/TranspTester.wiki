@@ -37,7 +37,7 @@ Many thanks to the awesome AHK community. Helpful threads are referenced as comm
 * [1998 Dr. Dobbs Article on Transparency](https://marknelson.us/posts/1998/03/01/transparent-atl-controls.html)
 * [Window Features](https://docs.microsoft.com/en-us/windows/win32/winmsg/window-features)
 * [High-Performance Window Layering Using the Windows Composition Engine](https://msdn.microsoft.com/magazine/dn745861?f=255&MSPPError=-2147217396)
-* [Reduce Graphics Flicker with Double Buffering for Forms and Controls](http://www.geocities.ws/dim_yimma_h/cdoublebuffering.htm)
+* Broken link- an alternative soon: [Reduce Graphics Flicker with Double Buffering for Forms and Controls](http://www.geocities.ws/dim_yimma_h/cdoublebuffering.htm)
 * Proof of Concept: [Transparent Buttons](https://gist.github.com/AHK-just-me/5476195)
 * Proof Of Concept: [Scrollable image list](https://autohotkey.com/board/topic/100333-proof-of-concept-scrollable-image-list-supports-gifs/)
 
